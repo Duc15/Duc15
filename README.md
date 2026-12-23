@@ -1,19 +1,16 @@
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Duc!;" />
 </h1>
-<h3 align="center">A Passionate Flutter Developer from Viet Nam</h3>
+<h3 align="center">A Developer from Viet Nam</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Duc15&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 # 💫 About Me:
-- 🔭 I’m currently studying in HAU
-- 🌱 I was born in Dong Anh, Ha Noi
-- 😄 My date of birth is 15/04/2002  
-- 🔭 Currently working with Flutter
-- 💬 Feel free to ask me anything about Flutter
-- 📫 Reach me at: [pm02duc@gmail.com](mailto:pm02duc@gmail.com)
+- 🌱 I was born in  Ha Noi
+- 💬 Feel free to ask me anything
+- 📫 Reach me at: @ChuVeXaoKe
 - 😄 Check out my work: [Projects](https://github.com/Duc15)
 - ✔*Github :* [Duc15](https://github.com/Duc15)
 
